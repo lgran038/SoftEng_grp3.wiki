@@ -32,7 +32,9 @@ Checker - Irma
 (2) Template focused "Facebook" for shelters
 
 
+
 _Note: All features listed are possible features but due to time restrictions only a few should be implemented._
+
 
 
 ### Features shared by both (1) and (2):
