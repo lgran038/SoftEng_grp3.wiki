@@ -14,7 +14,7 @@ Checker - Irma
 
 	 - A better way so search for and adopt a pet from a local shelter. 
 
-Why this project matters:
+### Why this project matters:
 
 	- Improves pet turnover by streamlining the adoption process
 
@@ -25,15 +25,17 @@ Why this project matters:
 	- Since overcrowding is addressed by quick turnover, less pets will be put down
 
 
-2 possible routes to take the project:
+### 2 possible routes to take the project:
 
 (1) Miami-Dade Animal Services Solution
 
 (2) Template focused "Facebook" for shelters
 
-Note: All features listed are possible features but due to time restrictions only a few should be implemented.
 
-Features shared by both (1) and (2):
+_Note: All features listed are possible features but due to time restrictions only a few should be implemented._
+
+
+### Features shared by both (1) and (2):
 
 	- Populate a database with the pets (Name, age, breed, bio, sex, picture, etc.)
 
@@ -52,7 +54,7 @@ Features shared by both (1) and (2):
 	- Side note: Hopefully we can ensure that all shelter pets are spayed / neutered	
 
 
-Possible features for both (1) and (2):
+### Possible features for both (1) and (2):
 
 	- Vaccinations / Rabies Tag reminders
 
@@ -61,7 +63,7 @@ Possible features for both (1) and (2):
 		- Either push notification or email reminder sent to pet owner
 
 
-Features / Requirements unique to (1):
+### Features / Requirements unique to (1):
 
 	- Focus strictly on Miami-Dade Animal Services
 
@@ -70,14 +72,14 @@ Features / Requirements unique to (1):
 	- Build it in a way so that we can in the future branch out to other shelters easily. 
 
 
-Features / Requirements unique to (2):
+### Features / Requirements unique to (2):
 
 	- Shelters work off of a template to build their own page
 
 	- Must be easy and intuitive to start own shelter page	
 
 
-Things to think about:
+### Things to think about:
 
 	- Similar websites exist, how is this different? Is it different enough?
 
@@ -88,14 +90,14 @@ Things to think about:
 	- Speak to an LA or the professor for feedback on viability of either route
 	
 
-Possible programming languages used:
+### Possible programming languages used:
 
 Backend: Java / Python
 
 Frontend: HTML / CSS / JavaScript
 
 
-Possible framework:
+### Possible framework:
 
 Ionic
 
