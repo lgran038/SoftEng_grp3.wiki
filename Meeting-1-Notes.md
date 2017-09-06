@@ -25,7 +25,7 @@ Checker - Irma
 	- Since overcrowding is addressed by quick turnover, less pets will be put down
 
 
-### 2 possible routes to take the project:
+### Two possible routes to take the project:
 
 (1) Miami-Dade Animal Services Solution
 
