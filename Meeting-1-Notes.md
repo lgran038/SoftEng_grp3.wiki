@@ -1,9 +1,13 @@
 # **MEETING 1 NOTES**
 
 **Team Roles:**
+
 Coordinator - Ciana
+
 Recorder - Luis
+
 Monitor - Kham
+
 Checker - Irma
 
 ## **Tentative Project Title** - _"Animal Shelter Facebook"_
